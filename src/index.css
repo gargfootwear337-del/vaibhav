@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Inter", "Helvetica Neue", Arial, sans-serif;
+  
+  --color-primary: #1A1A1B;
+  --color-accent: #FF5A00;
+  --color-bg: #F4F5F7;
+  --color-surface: #FFFFFF;
+  --color-border: #E1E4E8;
+  --color-text: #2D333A;
+  --color-text-muted: #6A737D;
+  --color-success: #28A745;
+
+  /* shadcn compatibility */
+  --color-background: var(--color-bg);
+  --color-foreground: var(--color-text);
+  --color-card: var(--color-surface);
+  --color-card-foreground: var(--color-text);
+  --color-popover: var(--color-surface);
+  --color-popover-foreground: var(--color-text);
+  --color-muted: var(--color-bg);
+  --color-muted-foreground: var(--color-text-muted);
+  --color-destructive: #ef4444;
+  --color-destructive-foreground: #ffffff;
+  --color-ring: var(--color-accent);
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-text font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight text-primary;
+  }
+}
+
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
